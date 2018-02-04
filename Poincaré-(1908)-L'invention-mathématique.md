@@ -2,4 +2,5 @@
 - [via](http://www-history.mcs.st-andrews.ac.uk/Biographies/Poincare.html)
 - 40 pages
 - from a cursory web search, doesn't appear to have been translated yet?
+  - [try this search](https://duckduckgo.com/?q="human+mind+seems+to+borrow+least+from+the+exterior+world"&atb=v66-6_a&t=cros&ia=web)
 - [`tw`](https://twitter.com/permutans/status/959975921511002112)
