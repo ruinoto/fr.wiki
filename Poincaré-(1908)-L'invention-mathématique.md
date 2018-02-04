@@ -1,0 +1,4 @@
+- https://archive.org/details/linventionmath00poin
+- [via](http://www-history.mcs.st-andrews.ac.uk/Biographies/Poincare.html)
+- 40 pages
+- doesn't appear to have been translated yet
